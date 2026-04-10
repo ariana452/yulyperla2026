@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yuly Romero | Renovación Popular</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .gradient-dark { background: linear-gradient(135deg, #005477 0%, #002d40 100%); }
+        .card-pilar:hover { transform: translateY(-10px); transition: 0.4s; }
+        .logo-shadow { filter: drop-shadow(0 4px 6px rgba(0,0,0,0.2)); }
+    </style>
+</head>
+<body class="bg-slate-50 font-sans">
+
+    <nav class="bg-white shadow-xl sticky top-0 z-50 border-b-4 border-cyan-500">
+        <div class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <div class="flex items-center space-x-4">
+                <img src="Partido.png" alt="Renovación Popular" class="h-20 w-auto logo-shadow -mb-8 mt-[-10px] bg-white p-1 rounded-b-xl">
+                <div class="pl-4">
+                    <span class="block text-2xl font-black text-cyan-800 leading-none">YULY ROMERO</span>
+                    <span class="text-xs font-bold text-cyan-600 uppercase tracking-widest">Futura Alcaldesa de La Perla</span>
+                </div>
+            </div>
+            <div class="hidden md:flex space-x-8 font-extrabold text-gray-700">
+                <a href="#inicio" class="hover:text-cyan-600 transition">INICIO</a>
+                <a href="#pilares" class="hover:text-cyan-600 transition">PROPUESTAS</a>
+                <a href="#vecinos" class="hover:text-cyan-600 transition">VECINOS</a>
+                <a href="sumate.html" class="bg-cyan-600 text-white px-6 py-2 rounded-full shadow-lg hover:bg-cyan-700 transition">SÚMATE</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="inicio" class="gradient-dark text-white pt-24 pb-32 relative overflow-hidden">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row items-center">
+            <div class="md:w-3/5 z-10">
+                <h2 class="text-cyan-400 font-bold mb-4 tracking-widest">RENOVACIÓN POPULAR</h2>
+                <h1 class="text-6xl md:text-8xl font-black mb-6 drop-shadow-2xl">LA PERLA <br> <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 to-white">SE RENUEVA</span></h1>
+                <p class="text-xl md:text-2xl mb-10 opacity-90 max-w-2xl leading-relaxed">Un compromiso real para transformar nuestro distrito con honestidad y capacidad.</p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#pilares" class="bg-cyan-500 text-white font-black py-4 px-10 rounded-xl shadow-[0_0_20px_rgba(6,182,212,0.5)] hover:bg-cyan-400 transition">MIS 5 COMPROMISOS</a>
+                    <a href="#vecinos" class="border-2 border-white/30 py-4 px-10 rounded-xl font-bold hover:bg-white/10 transition">VER RECORRIDOS</a>
+                </div>
+            </div>
+            <div class="md:w-2/5 mt-16 md:mt-0 relative">
+                <div class="absolute inset-0 bg-cyan-500 rounded-full filter blur-[100px] opacity-20 animate-pulse"></div>
+                <img src="yuly.jpeg" alt="Yuly Romero" class="relative z-10 w-full max-w-md mx-auto rounded-[40px] shadow-2xl border-b-8 border-cyan-400">
+            </div>
+        </div>
+    </section>
+
+ <section id="pilares" class="py-24 bg-white text-center">
+    <div class="container mx-auto px-6">
+        <h2 class="text-4xl font-black text-slate-800 mb-4 uppercase tracking-tight">5 Pilares para el Cambio</h2>
+        <div class="w-24 h-2 bg-cyan-500 mx-auto rounded-full mb-16"></div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-5 gap-6">
+            <div class="card-pilar bg-slate-50 p-8 rounded-3xl shadow-lg border-b-4 border-red-600 transition-all duration-300">
+                <div class="bg-red-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-user-shield text-3xl text-red-600"></i>
+                </div>
+                <h3 class="font-black text-lg mb-2 text-slate-800">SEGURIDAD</h3>
+                <p class="text-xs text-gray-500 leading-relaxed">Vigilancia inteligente 24/7 en todas nuestras calles.</p>
+            </div>
+
+            <div class="card-pilar bg-slate-50 p-8 rounded-3xl shadow-lg border-b-4 border-cyan-500 transition-all duration-300">
+                <div class="bg-cyan-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-laptop-code text-3xl text-cyan-600"></i>
+                </div>
+                <h3 class="font-black text-lg mb-2 text-slate-800">MODERNIDAD</h3>
+                <p class="text-xs text-gray-500 leading-relaxed">Trámites digitales rápidos y pistas modernas para el distrito.</p>
+            </div>
+
+            <div class="card-pilar bg-slate-50 p-8 rounded-3xl shadow-lg border-b-4 border-orange-500 transition-all duration-300">
+                <div class="bg-orange-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-volleyball text-3xl text-orange-600"></i>
+                </div>
+                <h3 class="font-black text-lg mb-2 text-slate-800">DEPORTE</h3>
+                <p class="text-xs text-gray-500 leading-relaxed">Nuevos complejos deportivos para alejar a la juventud de los vicios.</p>
+            </div>
+
+            <div class="card-pilar bg-slate-50 p-8 rounded-3xl shadow-lg border-b-4 border-green-500 transition-all duration-300">
+                <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-heart-pulse text-3xl text-green-600"></i>
+                </div>
+                <h3 class="font-black text-lg mb-2 text-slate-800">SALUD</h3>
+                <p class="text-xs text-gray-500 leading-relaxed">Atención médica primaria rápida y de calidad para todos.</p>
+            </div>
+
+            <div class="card-pilar bg-slate-50 p-8 rounded-3xl shadow-lg border-b-4 border-blue-900 transition-all duration-300">
+                <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-scale-balanced text-3xl text-blue-900"></i>
+                </div>
+                <h3 class="font-black text-lg mb-2 text-slate-800">ORDEN</h3>
+                <p class="text-xs text-gray-500 leading-relaxed">Limpieza pública constante y respeto estricto a nuestras normas.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section id="vecinos" class="py-20 bg-slate-100">
+    <div class="container mx-auto px-6 text-center">
+        <h2 class="text-4xl font-black text-slate-800 mb-12 uppercase tracking-tight">La Voz de los Vecinos</h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+            
+            <div class="bg-white p-4 rounded-3xl shadow-xl card-pilar transition-all duration-300">
+                <div class="overflow-hidden rounded-2xl h-64 bg-slate-200">
+                    <img src="vecinos.jpeg" alt="Escuchando a La Perla Alta" class="w-full h-full object-cover">
+                </div>
+                <p class="mt-4 font-bold text-cyan-700 italic">"Escuchando a La Perla Alta"</p>
+            </div>
+
+            <div class="bg-white p-4 rounded-3xl shadow-xl card-pilar transition-all duration-300">
+                <div class="overflow-hidden rounded-2xl h-64 bg-slate-200">
+                    <img src="deporte.jpeg" alt="Juntos por el cambio real" class="w-full h-full object-cover">
+                </div>
+                <p class="mt-4 font-bold text-cyan-700 italic">"Juntos Apoyando el Deporte"</p>
+            </div>
+
+            <div class="bg-white p-4 rounded-3xl shadow-xl card-pilar transition-all duration-300">
+                <div class="overflow-hidden rounded-2xl h-64 bg-slate-200">
+                    <img src="Emprendedor.jpeg" alt="Impulsando a los Emprendedores" class="w-full h-full object-cover">
+                </div>
+                <p class="mt-4 font-bold text-cyan-700 italic">"Apoyando el Deporte"</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <footer class="bg-slate-900 text-white py-12 text-center">
+        <p class="text-lg font-bold mb-4">YULY ROMERO - LA PERLA SE RENUEVA</p>
+        <p class="text-slate-500 text-sm">Contenido Político - Elecciones 2026</p>
+    </footer>
+
+</body>
+</html>
